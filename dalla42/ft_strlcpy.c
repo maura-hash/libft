@@ -9,6 +9,7 @@
 /*   Updated: 2026/05/20 14:54:33 by gicinzio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+#include "libft.h"
 
 size_t
 	strlcpy(char *dst, const char *src, size_t size)

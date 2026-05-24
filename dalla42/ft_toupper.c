@@ -9,7 +9,7 @@
 /*   Updated: 2026/05/21 18:14:15 by gicinzio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include <stdio.h>
+#include "libft.h"
 
 int	toupper(int c)
 {
@@ -20,10 +20,4 @@ int	toupper(int c)
 	}
 	else
 		return (c);
-}
-int main()
-{
-	int x = 100;
-	printf("%d", x);
-	return 0;
 }

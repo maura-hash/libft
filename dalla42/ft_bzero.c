@@ -9,15 +9,15 @@
 /*   Updated: 2026/05/21 17:49:53 by gicinzio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include <stdio.h>
+#include "libft.h"
 
 void	ft_bzero(void *s, size_t n)
 {
 	unsigned char	*str;
-	size_t			n;
+	size_t			i;
 
 	i = 0;
-	str = (unsigned char *)s;
+	str = (unsigned char *) s;
 	while (i < n)
 	{
 		str[i] = '\0';

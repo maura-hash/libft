@@ -9,6 +9,7 @@
 /*   Updated: 2026/05/23 11:01:53 by gicinzio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+#include "libft.h"
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {

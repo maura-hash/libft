@@ -9,13 +9,12 @@
 /*   Updated: 2026/05/21 19:34:20 by gicinzio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include <stdio.h>
+#include "libft.h"
 
 char	*strrchr(const char *s, int c)
 {
 	char	*str;
-	int	i;
+	int		i;
 
 	str = (char *) s;
 	i = 0;
@@ -33,11 +32,4 @@ char	*strrchr(const char *s, int c)
 		j--;
 	}
 	return (NULL);	
-}
-int main()
-{
-	char str[] = "ciao mamii";
-	int x = 'a';
-	printf("%s", strrchr(str, x));
-	return 0;
 }

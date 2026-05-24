@@ -9,7 +9,7 @@
 /*   Updated: 2026/05/23 11:21:13 by gicinzio         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-#include <stdio.h>
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
