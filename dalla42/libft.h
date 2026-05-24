@@ -3,6 +3,7 @@
 
 #include <stdio.h>
 #include <unistd.h>
+#include <libft.h>
 
 int ft_isalpha(int c);
 
@@ -40,3 +41,4 @@ char	*ft_strchr(char *s, int c);
 int     ft_strncmp(const char *s1, const char *s2, size_t n);
 
 #endif
+
