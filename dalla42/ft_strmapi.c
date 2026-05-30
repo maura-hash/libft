@@ -16,18 +16,23 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char)) // prende int, ch
 	size_t		i;
 	char	*result;
 
-	leng = ft_strlen(s)
+	if(!s)
+	{
+		return (NULL);
+	}
+	i = 0;
+	leng = ft_strlen(s);
 	result = malloc((leng + 1) * sizeof(char));
 	if(!result)
 	{
 		return (NULL);
 	}
-	while(i < len)
+	while(i < leng)
 	{
 		result[i] = f(i, s[i]);
 		i++;
 	}
-	result[len] = '\0';
+	result[i] = '\0';
 	return (result);
 }
 int main()
