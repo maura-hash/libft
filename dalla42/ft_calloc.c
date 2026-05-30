@@ -1,17 +1,25 @@
-#include <libft.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_calloc.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: gicinzio <marvin@42.fr>                    +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/05/25 19:08:30 by gicinzio          #+#    #+#             */
+/*   Updated: 2026/05/25 19:46:16 by gicinzio         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+#include "libft.h"
 
-void    *ft_calloc(size_t nmemb, size_t size)
+void	*ft_calloc(size_t nmemb, size_t size)
 {
-    char x[10];
-    int *boh = (int *)malloc(x * sizeof(int));//"scoretto"
-    int *boh = malloc(x * sizeof(*boh));//così e scirtto meglio
-    if(!boh)
-    {
-        printf("non ho capito");
-    }
-    else
-    {
-        printf("wow ha funzionato ho paura..");
-        free(boh);
-    }
+	int	*ptr;
+
+	ptr = malloc(nmemb * sizeof(size));
+	
+	if(ptr != NULL)
+	{
+		ft_memset(ptr, 0, nmemb);
+	}
+	return (ptr);
 }
