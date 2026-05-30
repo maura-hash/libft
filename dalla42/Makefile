@@ -6,23 +6,39 @@
 #    By: gicinzio <marvin@42.fr>                    +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/05/19 17:32:04 by gicinzio          #+#    #+#              #
-#    Updated: 2026/05/19 17:54:50 by gicinzio         ###   ########.fr        #
+#    Updated: 2026/05/30 19:49:10 by gicinzio         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-CC = gcc
+NAME = libft.a
+INCL	= libft.h
+IMCONFUSED	= ft_atoi.c ft_bzero.c ft_calloc.c ft_isalnum.c ft_isalpha.c ft_isascii.c ft_isdigit.c 			ft_isprint.c ft_itoa.c ft_memchr.c ft_memcmp.c ft_memcpy.c ft_memmove.c ft_memset.c 			ft_putchar_fd.c ft_putendl_fd.c ft_putnbr_fd.c ft_putstr_fd.c ft_split.c ft_strchr.c 
+		ftstrdup.c ft_striteri.c ft_strjoin.c ft_strlcat.c ft_strlcpy.c ft_strlen.c ft_strmapi.c		ft_strncmp.c ft_strnstr.c ft_strrchr.c ft_strteri.c ft_strtrim.c ft_substr.c 
+		ft_tolower.c ft_toupper.c
 
-CFLAGS = -Wall -Wextra -Werror
+OBJ	= $(IMCONFUSED:.c=.o)
+CC = cc
+RM = rm -f
+CFLAGS = -Wall -Wextra -Werror -I
 
-gine:
-	$(CC) $(CFLAGS) ft_isalnum.c ft_isascii.c -o gine
+%.o: %.c
+	$(CC) -c $(CFLAGS) $*.c
 
-droga: ft_isalnum.o ft_isascii.o
-	$(CC) $(CFLAGS) ft_isalnum.o ft_isascii.o -c droga
+all:
 
-ft_isalnum.o: ft_isalnum.c
-	 $(CC) $(CFLAGS) ft_isalnum.c
+clean:
+	rm -f
 
-ft_isascii.o: ft_isascii.c
-	$(CC) $(CFLAGS) ft_isascii.c
+fclean:
+
+re:
+
+.PHONY: clean
+
+
+
+
+
+
+
 
