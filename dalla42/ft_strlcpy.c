@@ -1,18 +1,19 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strlcpy.c                                       :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: gicinzio <marvin@42.fr>                    +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/05/20 12:17:32 by gicinzio          #+#    #+#             */
-/*   Updated: 2026/05/20 14:54:33 by gicinzio         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_strlcpy.c                                      :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/05/20 12:17:32 by gicinzio         #+#    #+#              */
+/*   Updated: 2026/05/31 21:07:58 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
 size_t
-	strlcpy(char *dst, const char *src, size_t size)
+strlcpy(char * dst, const char * src, size_t size)
 {
 	size_t	i;
 

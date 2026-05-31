@@ -34,11 +34,3 @@ fclean:
 re:
 
 .PHONY: clean
-
-
-
-
-
-
-
-

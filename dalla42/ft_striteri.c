@@ -1,19 +1,20 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_strteri.c                                       :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: gicinzio <marvin@42.fr>                    +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/05/30 17:54:53 by gicinzio          #+#    #+#             */
-/*   Updated: 2026/05/30 17:56:24 by gicinzio         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_striteri.c                                     :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/05/30 17:54:53 by gicinzio         #+#    #+#              */
+/*   Updated: 2026/05/31 21:07:48 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
+
 #include "libft.h"
 
-void	ft_striteri(char *s, void (*f)(unsigned int, char*))
+void	ft_striteri(char *s, void (*f)(unsigned int, char *))
 {
-	size_t		i;
+	size_t	i;
 
 	if (!s || !f)
 		return ;
