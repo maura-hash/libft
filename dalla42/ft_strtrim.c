@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/30 17:18:21 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/05/31 21:10:10 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/01 14:22:43 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,42 +29,25 @@ char	*ft_strtrim(char const *s1, char const *set)
 	size_t	i;
 	size_t	j;
 	size_t	leng;
-	size_t	trueleng;
 	size_t	k;
 
 	leng = ft_strlen(s1);
 	i = 0;
 	while (s1[i] && finder(s1[i], set))
-	{
 		i++;
-	}
 	j = leng - 1;
 	while (s1[j] && finder(s1[j], set))
-	{
 		j--;
-	}
-	trueleng = j - i + 1;
-	result = malloc((trueleng + 1) * sizeof(char));
+	result = malloc((j - i + 1) * sizeof(char));
 	if (!result)
-	{
 		return (NULL);
-	}
 	k = 0;
 	while (i <= j)
 	{
 		result[k] = s1[i];
-		k++;
 		i++;
+		k++;
 	}
 	result[k] = '\0';
 	return (result);
-}
-
-int	main(void)
-{
-	char const	*s1 = "xxxciaoxxx";
-	char const	*set = "x";
-
-	printf("%s", ft_strtrim(s1, set));
-	return (0);
 }

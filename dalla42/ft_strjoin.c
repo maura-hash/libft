@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/29 15:49:13 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/05/31 21:07:51 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/01 18:55:16 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,9 +24,7 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	strlen2 = ft_strlen(s2);
 	result = malloc((strlen1 + strlen2) * sizeof(char));
 	if (!result)
-	{
 		return (NULL);
-	}
 	i = 0;
 	while (s1[i])
 	{
@@ -41,13 +39,4 @@ char	*ft_strjoin(char const *s1, char const *s2)
 	}
 	result[i + j] = '\0';
 	return (result);
-}
-
-int	main(void)
-{
-	char const	*s1 = "cazzo guardi";
-	char const	*s2 = "stronzo.";
-
-	printf("%s", ft_strjoin(s1, s2));
-	return (0);
 }

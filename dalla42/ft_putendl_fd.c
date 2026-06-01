@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/31 21:07:26 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/05/31 21:07:26 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/01 19:08:25 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -26,5 +26,5 @@ void	ft_putendl_fd(char *s, int fd)
 		ft_putchar_fd(s[i], fd);
 		i++;
 	}
-	ft_putchar_fd('\n');
+	ft_putchar_fd('\n', fd);
 }

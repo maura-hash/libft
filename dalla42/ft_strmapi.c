@@ -6,12 +6,13 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/29 17:03:38 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/05/31 21:08:06 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/01 18:50:22 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-char	*ft_strmapi(char const *s, char (*f)(unsigned int, char)) // prende int, char e restituisce un pointer f
+
+char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 {
 	size_t	leng;
 	size_t	i;
