@@ -6,13 +6,13 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/20 15:32:03 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/05/31 21:09:32 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/03 17:33:36 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	toupper(int c)
+int	ft_toupper(int c)
 {
 	if (c >= 'a' && c <= 'z')
 	{

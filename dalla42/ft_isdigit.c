@@ -6,13 +6,13 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/18 15:37:11 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/05/31 21:06:41 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/03 17:29:47 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int	ft_isdigit(char c)
+int	ft_isdigit(int c)
 {
 	if (c >= 48 && c <= 57)
 	{

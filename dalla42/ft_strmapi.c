@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/29 17:03:38 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/01 18:50:22 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/03 17:53:05 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,9 +37,3 @@ char	*ft_strmapi(char const *s, char (*f)(unsigned int, char))
 	result[i] = '\0';
 	return (result);
 }
-
-int	main(void)
-{
-	char const	s[] = "ciao";
-}
-// sono sinceramente confusa ma in teroia è giusto

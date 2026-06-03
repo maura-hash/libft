@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/29 15:50:08 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/01 19:07:42 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/03 17:54:34 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,6 +27,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	size_t	strleng;
 	size_t	i;
 
+	result = 0;
 	if (!s)
 		return (NULL);
 	strleng = ft_strlen(s);

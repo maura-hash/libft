@@ -6,13 +6,13 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/31 21:05:23 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/01 18:53:22 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/03 17:36:25 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*ft_memmove(void *dest, const void *src, size_t len)
+void	*ft_memmove(void *dest, const void *src, size_t len)
 {
 	size_t	i;
 	size_t	j;
