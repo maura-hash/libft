@@ -6,32 +6,27 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/21 19:16:31 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/01 18:57:20 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/05 23:06:36 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-char	*strrchr(const char *s, int c)
+char	*ft_strrchr(const char *s, int c)
 {
-	char	*str;
-	int		i;
-	int		j;
+	int	i;
 
-	str = (char *) s;
-	i = 0;
-	while (str[i])
-	{
+	if (!s)
+		return (NULL);
+	while (s[i])
 		i++;
-	}
-	j = i - 1;
-	while (str[j])
+	while (i >= 0)
 	{
-		if (c == str[j])
+		if (s[i] == (char) c)
 		{
-			return (&str[j]);
+			return ((char *)(&s[i]));
+			i--;
 		}
-		j--;
 	}
 	return (NULL);
 }
