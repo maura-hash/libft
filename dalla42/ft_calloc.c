@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/25 19:08:30 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/05/31 21:06:29 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/06 20:54:15 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,16 @@
 
 void	*ft_calloc(size_t nmemb, size_t size)
 {
-	int	*ptr;
+	unsigned char	*ptr;
 
-	ptr = malloc(nmemb * sizeof(size));
-	if (ptr != NULL)
+	if (size != 0 && nmemb > SIZE_MAX / size)
+		return (NULL);
+	ptr = malloc(nmemb * size);
+	if (!ptr)
+		return (NULL);
+	else
 	{
-		ft_memset(ptr, 0, nmemb);
+		ft_memset(ptr, 0, (nmemb * size));
+		return (ptr);
 	}
-	return (ptr);
 }
