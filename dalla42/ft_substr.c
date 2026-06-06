@@ -6,15 +6,17 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/29 15:50:08 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/03 17:54:34 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/06 21:06:10 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static void	*check_mal(char *result)
+static char	*check_mal(void)
 {
-	result = malloc(1 * sizeof(char));
+	char	*result;
+
+	result = malloc(1);
 	if (!result)
 		return (NULL);
 	result[0] = '\0';
@@ -32,9 +34,7 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 		return (NULL);
 	strleng = ft_strlen(s);
 	if (start >= strleng)
-	{
-		check_mal(result);
-	}
+		return (check_mal());
 	if (len > (strleng - start))
 		len = strleng - start;
 	result = malloc((len + 1) * sizeof(char));
