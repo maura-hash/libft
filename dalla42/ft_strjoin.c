@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/29 15:49:13 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/01 18:55:16 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/06 21:21:35 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,13 @@
 
 char	*ft_strjoin(char const *s1, char const *s2)
 {
-	size_t	strlen1;
-	size_t	strlen2;
 	char	*result;
 	int		i;
 	int		j;
 
 	strlen1 = ft_strlen(s1);
 	strlen2 = ft_strlen(s2);
-	result = malloc((strlen1 + strlen2) * sizeof(char));
+	result = malloc(ft_strlen(s1) + ft_strlen(s2) + 1);
 	if (!result)
 		return (NULL);
 	i = 0;
@@ -38,5 +36,5 @@ char	*ft_strjoin(char const *s1, char const *s2)
 		j++;
 	}
 	result[i + j] = '\0';
-	return (result);
+	return (result[i + j]);
 }
