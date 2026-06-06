@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/21 19:16:31 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/05 23:06:36 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/06 12:17:35 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,7 @@ char	*ft_strrchr(const char *s, int c)
 
 	if (!s)
 		return (NULL);
+	i = 0;
 	while (s[i])
 		i++;
 	while (i >= 0)
