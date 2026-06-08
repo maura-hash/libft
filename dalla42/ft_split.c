@@ -6,73 +6,77 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/30 18:33:46 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/03 00:54:22 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/08 22:16:39 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static size_t	w_count(char const *s, char c)
+static int	ft_count_words(const char *s, char c)
 {
 	int	i;
-	int	counter;
+	int	words;
 
-	counter = 0;
 	i = 0;
+	words = 0;
 	while (s[i])
 	{
 		if (s[i] != c)
 		{
-			if (i == 0 && s[i - 1] == c)
-				counter++;
+			words++;
+			while (s[i] && s[i] != c)
+				i++;
 		}
+		else
+			i++;
+	}
+	return (words);
+}
+
+static char	*word_splitter(const char *s, char c)
+{
+	char	*word;
+	int		i;
+
+	i = 0;
+	while (s[i] && s[i] != c)
+		i++;
+	word = (char *) malloc(sizeof(char) * (i + 1));
+	if (!word)
+		return (NULL);
+	i = 0;
+	while (s[i] && s[i] != c)
+	{
+		word[i] = s[i];
 		i++;
 	}
-	return (counter);
-}
-
-static void	free_tab(char **tab, int j)
-{
-	while (j > 0)
-		free(tab[--j]);
-	free(tab);
-}
-
-static char	*get_word(char const *s, char c)
-{
-	int	len;
-
-	len = 0;
-	while (s[len] && s[len] != c)
-		len++;
-	return (ft_substr(s, 0, len));
+	word[i] = '\0';
+	return (word);
 }
 
 char	**ft_split(char const *s, char c)
 {
-	char	**tab;
 	int		i;
 	int		j;
+	char	**words;
 
-	tab = malloc(sizeof(char *) * (w_count(s, c) + 1));
-	if (!tab)
-		return (NULL);
 	i = 0;
 	j = 0;
+	words = (char **) malloc(sizeof(char *) * (ft_count_words(s, c) + 1));
+	if (!words || !s)
+		return (NULL);
 	while (s[i])
 	{
-		while (s[i] == c)
-			i++;
-		if (s[i])
+		if (s[i] != c)
 		{
-			tab[j] = get_word(&s[i], c);
-			if (!tab[j])
-				return (free_tab(tab, j), NULL);
+			words[j] = word_splitter(&s[i], c);
+			while (s[i] && s[i] != c)
+				i++;
 			j++;
 		}
-		while (s[i] && s[i] != c)
+		else
 			i++;
 	}
-	tab[j] = NULL;
-	return (tab);
+	words[j] = 0;
+	return (words);
 }

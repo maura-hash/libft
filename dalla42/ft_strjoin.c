@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/29 15:49:13 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/06 21:23:17 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/08 22:18:32 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -36,5 +36,5 @@ char	*ft_strjoin(char const *s1, char const *s2)
 		j++;
 	}
 	result[i + j] = '\0';
-	return (result[i + j]);
+	return (result);
 }

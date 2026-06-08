@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/23 11:04:37 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/05 23:12:23 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/08 22:15:13 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,5 +27,5 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 			return (str1[i] - str2[i]);
 		i++;
 	}
-	return (NULL);
+	return (0);
 }

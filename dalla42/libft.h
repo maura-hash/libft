@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/30 18:09:55 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/03 17:48:15 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/08 22:07:43 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,6 +17,8 @@
 # include <stdio.h>
 # include <unistd.h>
 # include <stdlib.h>
+# include <stdint.h>
+# include <limits.h>
 
 typedef struct s_list
 {

@@ -6,13 +6,13 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/30 17:18:21 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/06 21:45:12 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/08 22:24:25 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int	finder(char c, char const *set)
+static int	ft_finder(char c, char const *set)
 {
 	while (*set)
 	{
@@ -33,12 +33,12 @@ char	*ft_strtrim(char const *s1, char const *set)
 	if (!s1 || !set)
 		return (NULL);
 	i = 0;
-	while (s1[i] && finder(s1[i], set))
+	while (s1[i] && ft_finder(s1[i], set))
 		i++;
 	if (i == ft_strlen(s1))
 		return (ft_strdup(""));
 	j = ft_strlen(s1) - 1;
-	while (finder(s1[j], set))
+	while (ft_finder(s1[j], set))
 		j--;
 	result = malloc(j - i + 2);
 	if (!result)

@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/06/01 16:20:35 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/01 16:27:17 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/08 22:12:35 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,6 +14,8 @@
 
 t_list	*ft_lstlast(t_list *lst)
 {
+	if (!lst)
+		return (NULL);
 	while (lst->next)
 	{
 		lst = lst->next;

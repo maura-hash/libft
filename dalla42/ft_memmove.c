@@ -6,7 +6,7 @@
 /*   By: gicinzio <marvin@42.fr>                   #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/05/31 21:05:23 by gicinzio         #+#    #+#              */
-/*   Updated: 2026/06/05 23:12:04 by gicinzio        ###   ########.fr        */
+/*   Updated: 2026/06/08 22:16:00 by gicinzio        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,5 +37,5 @@ char	*ft_memmove(void *dest, const void *src, size_t len)
 			i++;
 		}
 	}
-	return (dest1);
+	return ((char *)(dest1));
 }
