@@ -1,22 +1,28 @@
-# This project has been created as part of the 42 curriculum <gicinzio>!
+# My own library 
 
-## Description
+This project has been created as part of the 42 curriculum by <gicinzio>!
+
+### Description
+
     Hiiii this is my first ever **BIG** project in 42, well atleast its big to me.
     The goal is to write my own library with some function of the libc and other functions that may also help me with future projects.
-## Instruction
-    To compile all of the function just do : 
+###  Instruction
+
+    To compile all of the function just do: 
     ```make
     ```
-    To clean the .o files :
+    To clean the .o files:
     ```make clean
     ```
-    And then clean the name of the compiled project : 
+    And then clean the name of the compiled project: 
     ```make fclean
     ```
-## Resources
+###  Resources
+
     I took a lot of inspiritations and mostly help from my peers (thank you walter)
     *AI was used in this project to accompany and guide me to better understanding the exercise that were given to me.
-## Detailed explanation
+### Detailed explanation
+
     1. First Part
     The first part of the project consists in implementing a set of functions from the libc. They behave just like the originals, following the man page. 
     The only "big" difference is in their names, they all start, without exception, with the prefix "ft_".
