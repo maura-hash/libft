@@ -11,9 +11,11 @@ The goal is to write my own library with some function of the libc and other fun
 To compile all of the function just do: 
     ```make
     ```
+
 To clean the .o files:
     ```make clean
     ```
+
 And then clean the name of the compiled project: 
     ```make fclean
     ```
@@ -23,9 +25,11 @@ I took a lot of inspiritations and mostly help from my peers (thank you walter)
 *AI was used in this project to accompany and guide me to better understanding the exercise that were given to me.
 ### Detailed explanation
 
-1. The first part of the project consists in implementing a set of functions from the libc. They behave just like the originals, following the man page. 
+1. The first part of the project consists in implementing a set of functions from the *libc*. They behave just like the originals, following the man page. 
 The only "big" difference is in their names, they all start, without exception, with the prefix "ft_".
-2. Then in the second part we have some additional function that may or may not be included in the libc.
-3. And last, and also least ... we have **linked list!**
+
+2. Then in the second part we have some *additional function* that may or may not be included in the libc.
+
+3. And last, and also least ... we have *linked list!*
 In this third part, i had to implement functions using a structure to manipulate linked list. 
 You can find the structure in line 23->27 in my **personal** .h file!
