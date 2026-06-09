@@ -22,7 +22,7 @@ And then clean the name of the compiled project:
 ###  Resources
 
 I took a lot of inspiritations and mostly help from my peers (thank you walter)
-*AI was used in this project to accompany and guide me to better understanding the exercise that were given to me.
+*AI was used in this project to accompany and guide me to better understanding the exercise that were given to me.*
 ### Detailed explanation
 
 1. The first part of the project consists in implementing a set of functions from the *libc*. They behave just like the originals, following the man page. 
