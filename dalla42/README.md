@@ -1,6 +1,4 @@
-# My own library 
-
-This project has been created as part of the 42 curriculum by gicinzio!
+*This project has been created as part of the 42 curriculum by gicinzio!*
 
 ### Description
 
@@ -16,7 +14,7 @@ To clean the .o files:
     ```make clean
     ```
 
-And then clean the name of the compiled project: 
+And lastly, to clean the archived created: 
     ```make fclean
     ```
 ###  Resources
